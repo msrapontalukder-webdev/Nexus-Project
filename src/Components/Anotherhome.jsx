@@ -2,7 +2,7 @@ import React from "react";
 
 const Anotherhome = () => {
   return (
-    <section className="bg-[#0B0F14] text-white py-20 px-6 relative overflow-hidden">
+    <section className="bg-[#0B0F14] text-white py-5 px-6 relative overflow-hidden">
       {/* Background Glow */}
       <div className=""></div>
 
